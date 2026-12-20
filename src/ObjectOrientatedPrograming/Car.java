@@ -9,4 +9,13 @@ public class Car {
     void Start(){
         isRunning = true;
     }
+    void Stop(){
+        isRunning = false;
+    }
+    void Drive(){
+        System.out.println("Your car is in drive");
+    }
+    void Reverse(){
+        System.out.println("Your car is in reverse");
+    }
 }
