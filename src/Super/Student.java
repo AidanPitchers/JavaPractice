@@ -8,6 +8,7 @@ public class Student extends Person {
         this.ave = ave;
         this.ID = ID;
     }
+    @Override
     void showName(){
         System.out.printf("%s: %s %s with average: %.2f", this.ID, this.first, this.last, this.ave);
     }
