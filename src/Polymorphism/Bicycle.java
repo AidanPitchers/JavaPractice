@@ -1,4 +1,10 @@
 package Polymorphism;
 
-public class Bicycle {
+
+public class Bicycle extends Vehicle{
+    @Override
+    void go(){
+        System.out.println("The bicycle is driving");
+
+    }
 }
