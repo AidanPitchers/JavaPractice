@@ -15,6 +15,20 @@ public class Main {
         map.put("banana", 3.0);
         map.put("orange", 2.0);
 
+        //map.remove("apple");
+
         System.out.println(map.get("apple"));
+
+        System.out.println(map.containsKey("orange"));
+        System.out.println(map.containsValue(1.5));
+        map.replace("banana",4.0);
+        System.out.println(map.size());
+        System.out.println(map);
+
+        for(String key: map.keySet()){
+            System.out.println(key + " : " + map.get(key));
+
+        }
+
     }
 }
